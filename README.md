@@ -15,11 +15,11 @@ An open-hardware breadboard board for the Microchip **dsPIC33CK256MC005**
 
 ## 📘 Lab manuals
 
-**Start here → [electronicssource.github.io/dspic33ck-nano](https://detrit445.github.io/dspic33ck-nano/)**: all manuals on one page.
+**Start here → [electronicssource.github.io/dspic33ck-nano](https://electronicssource.github.io/dspic33ck-nano/)**: all manuals on one page.
 
 | Manual | English | ภาษาไทย |
 |---|---|---|
-| 🆕 **Peripheral labs 31-38**: the special hardware of the dsPIC33CK256MC005 | [**Open the peripheral labs**](https://microchipthailand.github.io/dspic33ck-nano/arduino/dsPIC33CK_Nano_Peripheral_Labs.html) | [**เปิดคู่มือ peripheral ภาษาไทย**](https://microchipthailand.github.io/dspic33ck-nano/arduino/dsPIC33CK_Nano_Peripheral_Labs_TH.html) |
+| 🆕 **Peripheral labs 31-38**: the special hardware of the dsPIC33CK256MC005 | [**Open the peripheral labs**](https://electronicssource.github.io/dspic33ck-nano/arduino/dsPIC33CK_Nano_Peripheral_Labs.html) | [**เปิดคู่มือ peripheral ภาษาไทย**](https://electronicssource.github.io/dspic33ck-nano/arduino/dsPIC33CK_Nano_Peripheral_Labs_TH.html) |
 | **Main labs 01-30**: Basics, Advanced, Application | [**Open the lab manual**](https://microchipthailand.github.io/dspic33ck-nano/arduino/dsPIC33CK_Nano_Labs.html) | [**เปิดคู่มือภาษาไทย**](https://microchipthailand.github.io/dspic33ck-nano/arduino/dsPIC33CK_Nano_Labs_TH.html) |
 | **Board pinout**: every pin and Arduino function | [Pinout page](https://microchipthailand.github.io/dspic33ck-nano/arduino/dsPIC33CK_Nano_Pinout.html) | |
 
