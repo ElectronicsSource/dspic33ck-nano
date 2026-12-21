@@ -15,7 +15,7 @@ An open-hardware breadboard board for the Microchip **dsPIC33CK256MC005**
 
 ## 📘 Lab manuals
 
-**Start here → [microchipthailand.github.io/dspic33ck-nano](https://detrit445.github.io/dspic33ck-nano/)**: all manuals on one page.
+**Start here → [electronicssource.github.io/dspic33ck-nano](https://detrit445.github.io/dspic33ck-nano/)**: all manuals on one page.
 
 | Manual | English | ภาษาไทย |
 |---|---|---|
