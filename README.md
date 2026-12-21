@@ -20,8 +20,8 @@ An open-hardware breadboard board for the Microchip **dsPIC33CK256MC005**
 | Manual | English | ภาษาไทย |
 |---|---|---|
 | 🆕 **Peripheral labs 31-38**: the special hardware of the dsPIC33CK256MC005 | [**Open the peripheral labs**](https://electronicssource.github.io/dspic33ck-nano/arduino/dsPIC33CK_Nano_Peripheral_Labs.html) | [**เปิดคู่มือ peripheral ภาษาไทย**](https://electronicssource.github.io/dspic33ck-nano/arduino/dsPIC33CK_Nano_Peripheral_Labs_TH.html) |
-| **Main labs 01-30**: Basics, Advanced, Application | [**Open the lab manual**](https://microchipthailand.github.io/dspic33ck-nano/arduino/dsPIC33CK_Nano_Labs.html) | [**เปิดคู่มือภาษาไทย**](https://microchipthailand.github.io/dspic33ck-nano/arduino/dsPIC33CK_Nano_Labs_TH.html) |
-| **Board pinout**: every pin and Arduino function | [Pinout page](https://microchipthailand.github.io/dspic33ck-nano/arduino/dsPIC33CK_Nano_Pinout.html) | |
+| **Main labs 01-30**: Basics, Advanced, Application | [**Open the lab manual**](https://electronicssource.github.io/dspic33ck-nano/arduino/dsPIC33CK_Nano_Labs.html) | [**เปิดคู่มือภาษาไทย**](https://electronicssource.github.io/dspic33ck-nano/arduino/dsPIC33CK_Nano_Labs_TH.html) |
+| **Board pinout**: every pin and Arduino function | [Pinout page](https://electronicssource.github.io/dspic33ck-nano/arduino/dsPIC33CK_Nano_Pinout.html) | |
 
 ### 🆕 New in v1.0.3: tested on the first prototype board
 
@@ -34,14 +34,14 @@ An open-hardware breadboard board for the Microchip **dsPIC33CK256MC005**
 
 | Lab | Topic | What you build |
 |---|---|---|
-| [Lab 31](https://microchipthailand.github.io/dspic33ck-nano/arduino/dsPIC33CK_Nano_Peripheral_Labs.html#lab31) | Analog comparator | CMP1 + DAC threshold, hysteresis, edge counter, a SAR ADC built from DAC + comparator |
-| [Lab 32](https://microchipthailand.github.io/dspic33ck-nano/arduino/dsPIC33CK_Nano_Peripheral_Labs.html#lab32) | Peripheral Pin Select | move a PWM and an interrupt input between pins at run time, virtual pins, IOLOCK |
-| [Lab 33](https://microchipthailand.github.io/dspic33ck-nano/arduino/dsPIC33CK_Nano_Peripheral_Labs.html#lab33) | Peripheral Trigger Generator | a step program that blinks the LED, reacts to the button and makes 1 kHz with zero CPU time |
-| [Lab 34](https://microchipthailand.github.io/dspic33ck-nano/arduino/dsPIC33CK_Nano_Peripheral_Labs.html#lab34) | CRC engine | CRC-8/16/32 self-test, speed against software, Modbus frame check, flash fingerprint |
-| [Lab 35](https://microchipthailand.github.io/dspic33ck-nano/arduino/dsPIC33CK_Nano_Peripheral_Labs.html#lab35) | Deadman Timer | instruction-count watchdog with a window: too late, too early and wrong key are caught |
-| [Lab 36](https://microchipthailand.github.io/dspic33ck-nano/arduino/dsPIC33CK_Nano_Peripheral_Labs.html#lab36) | DSP math | Q15, 40-bit accumulators, MAC, FIR benchmark, RMS, Goertzel DTMF decoder |
-| [Lab 37](https://microchipthailand.github.io/dspic33ck-nano/arduino/dsPIC33CK_Nano_Peripheral_Labs.html#lab37) | Six-channel PWM | 6 independent channels at 2.5 ns plus dithering, 6-phase interleave, breathing LEDs |
-| [Lab 38](https://microchipthailand.github.io/dspic33ck-nano/arduino/dsPIC33CK_Nano_Peripheral_Labs.html#lab38) | Advanced 12-bit ADC | all 22 channels, 6-12 bit, timer/PWM triggers, compare window, oversampling, AVDD from the band gap |
+| [Lab 31](https://electronicssource.github.io/dspic33ck-nano/arduino/dsPIC33CK_Nano_Peripheral_Labs.html#lab31) | Analog comparator | CMP1 + DAC threshold, hysteresis, edge counter, a SAR ADC built from DAC + comparator |
+| [Lab 32](https://electronicssource.github.io/dspic33ck-nano/arduino/dsPIC33CK_Nano_Peripheral_Labs.html#lab32) | Peripheral Pin Select | move a PWM and an interrupt input between pins at run time, virtual pins, IOLOCK |
+| [Lab 33](https://electronicssource.github.io/dspic33ck-nano/arduino/dsPIC33CK_Nano_Peripheral_Labs.html#lab33) | Peripheral Trigger Generator | a step program that blinks the LED, reacts to the button and makes 1 kHz with zero CPU time |
+| [Lab 34](https://electronicssource.github.io/dspic33ck-nano/arduino/dsPIC33CK_Nano_Peripheral_Labs.html#lab34) | CRC engine | CRC-8/16/32 self-test, speed against software, Modbus frame check, flash fingerprint |
+| [Lab 35](https://electronicssource.github.io/dspic33ck-nano/arduino/dsPIC33CK_Nano_Peripheral_Labs.html#lab35) | Deadman Timer | instruction-count watchdog with a window: too late, too early and wrong key are caught |
+| [Lab 36](https://electronicssource.github.io/dspic33ck-nano/arduino/dsPIC33CK_Nano_Peripheral_Labs.html#lab36) | DSP math | Q15, 40-bit accumulators, MAC, FIR benchmark, RMS, Goertzel DTMF decoder |
+| [Lab 37](https://electronicssource.github.io/dspic33ck-nano/arduino/dsPIC33CK_Nano_Peripheral_Labs.html#lab37) | Six-channel PWM | 6 independent channels at 2.5 ns plus dithering, 6-phase interleave, breathing LEDs |
+| [Lab 38](https://electronicssource.github.io/dspic33ck-nano/arduino/dsPIC33CK_Nano_Peripheral_Labs.html#lab38) | Advanced 12-bit ADC | all 22 channels, 6-12 bit, timer/PWM triggers, compare window, oversampling, AVDD from the band gap |
 
 Each peripheral lab keeps the hardware driver in its own `.h` tab, so the `.ino` stays short.
 In the Arduino IDE, find them under *File → Examples → dsPIC33CK_Nano_Peripherals*.
@@ -94,7 +94,7 @@ names (`D5`, `A2`, ...) in sketches.
 | Analog inputs A0–A4 | A0–A4 (D0–D4) | RA0–RA4 | J2-15 … J2-19 |
 | Programming (PICkit / SNAP) | – | MCLR, PGD3 = RB5, PGC3 = RB6 | ICSP header J4 |
 
-All I/O is 3.3 V. Full table with every pin and alternate function: [pinout page](https://microchipthailand.github.io/dspic33ck-nano/arduino/dsPIC33CK_Nano_Pinout.html).
+All I/O is 3.3 V. Full table with every pin and alternate function: [pinout page](https://electronicssource.github.io/dspic33ck-nano/arduino/dsPIC33CK_Nano_Pinout.html).
 
 | | |
 |---|---|
@@ -153,7 +153,7 @@ LICENSE  NOTICE.md  LICENSES/  licensing and third-party notices
 </p>
 <p align="center"><sub>Left: Arduino IDE settings for serial upload. Right: the board on a USB-serial adapter through J5.</sub></p>
 
-More detail: [`arduino/README.md`](arduino/README.md) and the [lab manual](https://microchipthailand.github.io/dspic33ck-nano/arduino/dsPIC33CK_Nano_Labs.html).
+More detail: [`arduino/README.md`](arduino/README.md) and the [lab manual](https://electronicssource.github.io/dspic33ck-nano/arduino/dsPIC33CK_Nano_Labs.html).
 
 ## MPLAB X / VS Code (no Arduino)
 
